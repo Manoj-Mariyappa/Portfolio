@@ -1,126 +1,191 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Manoj M | AI & ML Enthusiast</title>
-  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
-  <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Manoj M | AI Engineer & Data Scientist, Bengaluru</title>
+<meta name="description" content="Manoj M is an AI engineer and data scientist in Bengaluru working across machine learning, generative AI and analytics. Projects include healthcare ticket classification and an analytics copilot.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Manoj M | AI Engineer & Data Scientist">
+<meta property="og:description" content="I build intelligent systems that turn data into decisions. Machine learning, generative AI and analytics.">
+<meta property="og:url" content="https://manoj-mariyappa.github.io/Portfolio/">
+<meta name="theme-color" content="#f7f2e8">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Source+Sans+3:wght@400;600&display=swap">
+<link rel="stylesheet" href="styles.css">
+<script>document.documentElement.classList.add('js')</script>
 </head>
-<body class="bg-gray-100 text-gray-800 font-sans">
-
-  <!-- Navbar -->
-  <nav class="bg-blue-900 text-white p-4 shadow-md sticky top-0 z-50">
-    <div class="container mx-auto flex justify-between items-center">
-      <h1 class="text-2xl font-bold">Manoj M</h1>
-      <div class="space-x-4">
-        <a href="#about" class="hover:underline">About</a>
-        <a href="#skills" class="hover:underline">Skills</a>
-        <a href="#projects" class="hover:underline">Projects</a>
-        <a href="#ai" class="hover:underline">AI Tools</a>
-        <a href="#contact" class="hover:underline">Contact</a>
-        <a href="resume.pdf" target="_blank" class="bg-white text-blue-900 px-3 py-1 rounded hover:bg-blue-200">Download Resume</a>
-      </div>
-    </div>
-  </nav>
-
-  <!-- Hero Section -->
-  <section class="bg-blue-100 text-center py-16">
-    <h2 class="text-4xl font-bold mb-4">Hi, I'm <span class="text-blue-800">Manoj</span></h2>
-    <p class="text-xl text-gray-700">
-      <span id="typed"></span>
-    </p>
-  </section>
-
-  <!-- About -->
-  <section id="about" class="p-6">
-    <div class="max-w-4xl mx-auto text-center">
-      <h2 class="text-2xl font-bold text-blue-800 mb-2">About Me</h2>
-      <p>
-        I'm a postgraduate Computer Science student from Bengaluru, passionate about AI/ML, Python, data analysis, and building web apps.
-        I love solving real-world problems with code and making interactive solutions. I can also build modern websites using AI-powered tools and frameworks to deliver rapid, intelligent web experiences.
-      </p>
-    </div>
-  </section>
-
-  <!-- Skills -->
-  <section id="skills" class="bg-white p-6">
-    <div class="max-w-4xl mx-auto text-center">
-      <h2 class="text-2xl font-bold text-blue-800 mb-4">Skills & Tools</h2>
-      <div class="flex flex-wrap justify-center gap-4">
-        <span class="bg-blue-200 px-4 py-2 rounded-full">Python</span>
-        <span class="bg-blue-200 px-4 py-2 rounded-full">HTML/CSS</span>
-        <span class="bg-blue-200 px-4 py-2 rounded-full">SQL</span>
-        <span class="bg-blue-200 px-4 py-2 rounded-full">Machine Learning</span>
-        <span class="bg-blue-200 px-4 py-2 rounded-full">Data Analysis</span>
-        <span class="bg-blue-200 px-4 py-2 rounded-full">ChatGPT</span>
-        <span class="bg-blue-200 px-4 py-2 rounded-full">Claude</span>
-        <span class="bg-blue-200 px-4 py-2 rounded-full">Gemini</span>
-        <span class="bg-blue-200 px-4 py-2 rounded-full">Gamma</span>
-      </div>
-    </div>
-  </section>
-
-  <!-- Projects -->
-  <section id="projects" class="p-6 bg-gray-50">
-    <div class="max-w-4xl mx-auto">
-      <h2 class="text-2xl font-bold text-blue-800 mb-4 text-center">Projects</h2>
-      <div class="space-y-4">
-        <details class="bg-white p-4 rounded shadow">
-          <summary class="font-semibold cursor-pointer">Parkinson's Disease Prediction</summary>
-          <p>Developed a machine learning model using clinical datasets to predict the risk of Parkinson's disease using Support Vector Machine (SVM) and Random Forest algorithms. Built a Streamlit-based interface for ease of access by patients or healthcare professionals.</p>
-          <a href="https://parkinsonmlapp.streamlit.app/" target="_blank" class="text-blue-600 underline">Launch App</a>
-        </details>
-        <details class="bg-white p-4 rounded shadow">
-          <summary class="font-semibold cursor-pointer">Supermarket Billing System</summary>
-          <p>Implemented a Python-based billing system for supermarkets. Integrated real-time analytics and ML-based sales prediction. Included modules for trending product detection and personalized customer suggestions.</p>
-        </details>
-        <details class="bg-white p-4 rounded shadow">
-          <summary class="font-semibold cursor-pointer">Video Game Sales Analysis</summary>
-          <p>Conducted exploratory data analysis (EDA) on global video game sales. Identified trends across platforms, genres, and regions. Built dashboards using Matplotlib and Seaborn for insights into player preferences and market potential.</p>
-        </details>
-        <details class="bg-white p-4 rounded shadow">
-          <summary class="font-semibold cursor-pointer">Event Management Website</summary>
-          <p>Created a dynamic frontend website for a startup offering event services. Features included event booking, service listings, contact forms, and a clean UI using HTML and CSS.</p>
-          <!--<a href="https://github.com/yourusername/event-management-website" target="_blank" class="text-blue-600 underline">View Project</a>-->
-        </details>
-      </div>
-    </div>
-  </section>
-
-  <!-- AI Tools -->
-  <section id="ai" class="p-6">
-    <div class="max-w-4xl mx-auto text-center">
-      <h2 class="text-2xl font-bold text-blue-800 mb-2">AI Tools Expertise</h2>
-      <ul class="list-disc list-inside">
-        <li><strong>ChatGPT:</strong> Building chatbots and content generation.</li>
-        <li><strong>Claude:</strong> Text summarization and creative writing.</li>
-        <li><strong>Gemini:</strong> Multimodal tasks and search-based generation.</li>
-        <li><strong>Gamma:</strong> AI-powered presentations and pitch decks.</li>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="brand" href="#top">Manoj M</a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav" aria-label="Main">
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <!-- RESUME: remove this line if you don't want a resume link -->
+        <li><a class="resume" href="resume.pdf">Resume (PDF)</a></li>
       </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+<section class="hero wrap" id="top">
+  <div class="hero-text">
+    <p class="eyebrow">AI Engineer &amp; Data Scientist · Bengaluru, India</p>
+    <h1>I build intelligent systems that turn data into decisions.</h1>
+    <p class="lead">I work across machine learning, generative AI, and analytics—from improving healthcare ticket routing to building copilots that help people explore business data.</p>
+    <p class="btns"><a class="btn primary" href="#projects">View my work →</a> <a class="btn" href="#contact">Get in touch</a></p>
+  </div>
+  <aside class="highlight" aria-label="Achievement highlight">
+    <p class="big"><span>65%</span> → <span>82%</span></p>
+    <p class="hl-title">Healthcare ticket-routing accuracy</p>
+    <p>Improved a multiclass classification system covering 70+ queues. That is an accuracy gain of 17 percentage points.</p>
+  </aside>
+</section>
+
+<section class="wrap section reveal" id="about">
+  <h2>From data science to AI engineering</h2>
+  <div class="prose">
+    <p>I’m Manoj, an AI engineer and data scientist based in Bengaluru. My work brings together machine learning, natural language processing, APIs, and generative AI to solve practical problems.</p>
+    <p>I started by working on healthcare ticket classification, where I explored different models, investigated data quality, and improved routing accuracy. I now work on analytics copilots and AI services that help users ask questions of business data and find relevant information.</p>
+    <p>I enjoy understanding a problem end to end—from the data and model to the experience people use.</p>
+  </div>
+</section>
+
+<section class="wrap section reveal" id="experience">
+  <h2>Experience</h2>
+  <p class="company">Analyttica Datalab <span>Three roles, one company</span></p>
+  <ol class="timeline">
+    <li>
+      <p class="date">July 2026 – Present</p>
+      <h3>Junior AI Engineer</h3>
+      <p>Build components for an analytics copilot that routes business questions to SQL-based analysis or semantic retrieval. Work with FastAPI, LangGraph, Pinecone, and Amazon Athena to support context-aware workflows, KPI discovery, and text-to-SQL.</p>
+    </li>
+    <li>
+      <p class="date">February 2026 – June 2026</p>
+      <h3>Junior Data Scientist</h3>
+      <p>Built and evaluated a multiclass healthcare ticket classifier for more than 70 queues. Improved accuracy from 65% to 82% through data analysis, feature engineering, and model experimentation.</p>
+      <ul>
+        <li>Analyzed approximately 700,000 tickets.</li>
+        <li>Investigated conflicting labels and performance across less frequent queues.</li>
+        <li>Compared traditional machine learning and transformer-based approaches.</li>
+      </ul>
+    </li>
+    <li>
+      <p class="date">December 2025 – January 2026</p>
+      <h3>Data Science Intern</h3>
+      <p>Prepared text data for NLP experiments and supported model development for healthcare ticket classification.</p>
+    </li>
+  </ol>
+</section>
+
+<section class="wrap section" id="projects">
+  <h2>Projects</h2>
+
+  <article class="card reveal">
+    <p class="tag pro">Professional work</p>
+    <h3>Healthcare Ticket Classification</h3>
+    <p>Helped improve automated routing of healthcare support tickets across more than 70 queues.</p>
+    <figure class="gain">
+      <figcaption>Model accuracy, multiclass queue routing (70+ queues)</figcaption>
+      <div class="row"><span>Before</span><div class="track"><i style="width:65%"></i></div><b>65%</b></div>
+      <div class="row"><span>After</span><div class="track"><i class="after" style="width:82%"></i></div><b>82%</b></div>
+      <p class="note">An increase of 17 percentage points.</p>
+    </figure>
+    <ul>
+      <li>Analyzed approximately 700,000 tickets and investigated inconsistent labels.</li>
+      <li>Compared models including linear SVMs and transformer-based approaches.</li>
+      <li>Used TF-IDF and sentence embeddings to represent ticket text.</li>
+    </ul>
+    <p class="chips" aria-label="Technologies"><span>Python</span><span>scikit-learn</span><span>TF-IDF</span><span>SVM</span><span>NLP</span><span>embeddings</span></p>
+  </article>
+
+  <article class="card reveal">
+    <p class="tag pro">Professional work</p>
+    <h3>Analytics Copilot</h3>
+    <p>Contributed to an AI-powered analytics copilot that helps users explore business metrics and ask questions in natural language.</p>
+    <div class="split">
+      <ul>
+        <li>Built or contributed to workflows for routing questions to analytics or semantic retrieval.</li>
+        <li>Worked on text-to-SQL workflows using business and table metadata.</li>
+        <li>Used KPI definitions and conversational context to support follow-up questions.</li>
+      </ul>
+      <figure class="chat" aria-label="Illustrative example conversation">
+        <figcaption>Illustrative example. Not a live chatbot, and no real data is shown.</figcaption>
+        <p class="msg user"><b>User</b>“What is the case fill rate?”</p>
+        <p class="msg bot"><b>Copilot</b>“Here is the case fill rate for the selected period, along with the definition and relevant business context.”</p>
+      </figure>
     </div>
-  </section>
+    <p class="chips" aria-label="Technologies"><span>Python</span><span>FastAPI</span><span>LangGraph</span><span>SQL</span><span>Amazon Athena</span><span>Pinecone</span></p>
+  </article>
 
-  <!-- Contact -->
-  <section id="contact" class="bg-blue-900 text-white p-6 text-center">
-    <h2 class="text-xl font-bold">Let’s Work Together</h2>
-    <p>Email: <a href="mailto:200231manoj@gmail.com" class="underline">200231manoj@gmail.com</a></p>
-    <p>Phone: <a href="tel:+916362063368" class="underline">6362063368</a></p>
-  </section>
+  <div class="pair">
+    <article class="card reveal">
+      <p class="tag">Analytics project</p>
+      <h3>Semantics Studio D3</h3>
+      <p>An analytics application for exploring business KPIs through natural-language questions and structured analysis.</p>
+      <ul>
+        <li>Explores KPI values and dimensions through a semantic layer.</li>
+        <li>Supports investigation of changes and follow-up questions.</li>
+        <li>Uses Streamlit for the application experience.</li>
+      </ul>
+      <p class="chips" aria-label="Technologies"><span>Python</span><span>Streamlit</span><span>SQL</span><span>Cube</span><span>LLMs</span></p>
+    </article>
+    <article class="card reveal">
+      <p class="tag">Personal project</p>
+      <h3>Parkinson’s Disease Prediction</h3>
+      <p>An educational project: a machine learning application using clinical data to estimate Parkinson’s disease risk. It compares Support Vector Machine and Random Forest approaches and has a Streamlit interface. It is not clinically validated and is not medical advice.</p>
+      <p class="chips" aria-label="Technologies"><span>Python</span><span>scikit-learn</span><span>Streamlit</span><span>SVM</span><span>Random Forest</span></p>
+      <p class="links"><a href="https://parkinsonmlapp.streamlit.app/" rel="noopener">Open the live application</a> <a href="https://github.com/Manoj-Mariyappa/parkinson_ml_app" rel="noopener">View the source code on GitHub</a></p>
+    </article>
+  </div>
 
-  <script>
-    var typed = new Typed("#typed", {
-      strings: [
-        "AI/ML Developer",
-        "Data Analyst",
-        "Data Scientist",
-        "AI Tools Specialist: ChatGPT, Claude, Gemini, Gamma"
-      ],
-      typeSpeed: 60,
-      backSpeed: 40,
-      loop: true
-    });
-  </script>
+  <h3 class="more-h">More projects</h3>
+  <div class="more">
+    <details><summary>Supermarket Billing System</summary><p>Python billing application with sales analytics, sales prediction, trending product detection, and customer suggestions.</p></details>
+    <details><summary>Video Game Sales Analysis</summary><p>Exploratory analysis of global game sales across platforms, genres, and regions using Matplotlib and Seaborn.</p></details>
+    <details><summary>Event Management Website</summary><p>Frontend website with service listings, event booking, and contact forms using HTML and CSS.</p></details>
+  </div>
+</section>
 
+<section class="wrap section reveal" id="skills">
+  <h2>Skills</h2>
+  <div class="skills">
+    <div><h3>Machine learning and data</h3><p>Python, Pandas, NumPy, scikit-learn, NLP, TF-IDF, feature engineering, model evaluation, Matplotlib, Seaborn</p></div>
+    <div><h3>Generative AI</h3><p>RAG, LangGraph, prompt engineering, embeddings, Pinecone, FAISS, LLM APIs</p></div>
+    <div><h3>Backend and data</h3><p>FastAPI, REST APIs, SQL, Amazon Athena, MongoDB, Redis, Kafka</p></div>
+    <div><h3>Tools</h3><p>Git, Docker, Streamlit, Langfuse</p></div>
+  </div>
+  <h3 class="more-h">Education</h3>
+  <ul class="edu">
+    <li><b>Master of Computer Applications</b><br>Bangalore Institute of Technology</li>
+    <li><b>Bachelor of Science</b><br>Electronics, Mathematics and Computer Science. Completed 2023</li>
+  </ul>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap reveal">
+    <h2>Let’s build something useful.</h2>
+    <p class="lead">Interested in discussing an AI, machine learning, or data science opportunity? I’d be happy to connect.</p>
+    <ul class="contact-list">
+      <li><span>Email</span><a href="mailto:200231manoj@gmail.com">200231manoj@gmail.com</a></li>
+      <li><span>Phone</span><a href="tel:+916362063368">+91 63620 63368</a></li>
+      <li><span>LinkedIn</span><a href="https://linkedin.com/in/manoj-mariyappa-b1b00b165" rel="noopener">linkedin.com/in/manoj-mariyappa-b1b00b165</a></li>
+      <li><span>GitHub</span><a href="https://github.com/Manoj-Mariyappa" rel="noopener">github.com/Manoj-Mariyappa</a></li>
+    </ul>
+  </div>
+</section>
+</main>
+
+<footer class="wrap foot"><p>Manoj M · Bengaluru, India</p></footer>
+<script src="script.js"></script>
 </body>
 </html>
